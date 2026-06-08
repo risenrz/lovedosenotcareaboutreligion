@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Naaz</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Georgia',serif;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+background:linear-gradient(135deg,#07141f,#0f172a,#1e293b);
+color:white;
+position:relative;
+}
+
+/* Premium Corners */
+
+.corner{
+position:absolute;
+width:180px;
+height:180px;
+border:4px solid rgba(212,175,55,.8);
+}
+
+.tl{
+top:20px;
+left:20px;
+border-right:none;
+border-bottom:none;
+border-radius:40px 0 0 0;
+}
+
+.tr{
+top:20px;
+right:20px;
+border-left:none;
+border-bottom:none;
+border-radius:0 40px 0 0;
+}
+
+.bl{
+bottom:20px;
+left:20px;
+border-right:none;
+border-top:none;
+border-radius:0 0 0 40px;
+}
+
+.br{
+bottom:20px;
+right:20px;
+border-left:none;
+border-top:none;
+border-radius:0 0 40px 0;
+}
+
+.container{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 10%;
+}
+
+.left h1{
+font-size:5rem;
+color:#d4af37;
+text-shadow:0 0 25px #d4af37;
+}
+
+.left span{
+display:block;
+font-size:6rem;
+margin-top:10px;
+}
+
+.heart{
+font-size:10rem;
+color:#d4af37;
+animation:heartbeat 1.5s infinite;
+filter:drop-shadow(0 0 30px gold);
+}
+
+@keyframes heartbeat{
+50%{
+transform:scale(1.2);
+}
+}
+
+.btn{
+margin-top:40px;
+padding:18px 45px;
+font-size:1.2rem;
+background:gold;
+border:none;
+border-radius:50px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.book{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%) scale(0);
+width:700px;
+height:450px;
+background:#fdf6e3;
+color:#333;
+padding:40px;
+overflow:auto;
+border-radius:12px;
+box-shadow:0 0 50px rgba(0,0,0,.5);
+transition:.7s;
+z-index:100;
+}
+
+.book.show{
+transform:translate(-50%,-50%) scale(1);
+}
+
+.book h2{
+text-align:center;
+color:#b8860b;
+margin-bottom:20px;
+}
+
+.balloon{
+position:absolute;
+bottom:-150px;
+font-size:50px;
+animation:fly 12s linear infinite;
+}
+
+@keyframes fly{
+0%{
+transform:translateY(0);
+}
+100%{
+transform:translateY(-120vh);
+}
+}
+
+.b1{left:10%;animation-delay:0s;}
+.b2{left:30%;animation-delay:3s;}
+.b3{left:50%;animation-delay:6s;}
+.b4{left:70%;animation-delay:2s;}
+.b5{left:90%;animation-delay:8s;}
+
+</style>
+</head>
+
+<body>
+
+<div class="corner tl"></div>
+<div class="corner tr"></div>
+<div class="corner bl"></div>
+<div class="corner br"></div>
+
+<div class="balloon b1">🎈</div>
+<div class="balloon b2">🎈</div>
+<div class="balloon b3">🎈</div>
+<div class="balloon b4">🎈</div>
+<div class="balloon b5">🎈</div>
+
+<div class="container">
+
+<div class="left">
+<h1>Happy Birthday</h1>
+<span>Naaz ✨</span>
+
+<button class="btn" onclick="openBook()">
+Click Here Naaz ❤️
+</button>
+</div>
+
+<div class="right">
+<div class="heart">♥</div>
+</div>
+
+</div>
+
+<div class="book" id="book">
+
+<h2>Dear Naaz ❤️</h2>
+
+<p>
+Naaz, tum sirf ek naam nahi ho, balki ek ehsaas ho.
+Tumhari muskurahat kisi bhi din ko roshan kar sakti hai.
+Tumhari baatein dil ko sukoon deti hain aur tumhari
+maujoodgi har pal ko khaas bana deti hai.
+</p>
+
+<br>
+
+<p>
+Allah tumhari zindagi ko khushiyon, barkaton aur
+kamyabiyon se bhar de. Tum hamesha isi tarah
+pyari, nek dil aur khoobsurat raho.
+Tumhari har dua qubool ho aur har sapna poora ho.
+</p>
+
+<br>
+
+<p>
+Aaj ka din sirf tumhara hai. Tum duniya ki sabse
+anmol aur khaas ladkiyon mein se ek ho.
+Tumhara dil jitna khoobsurat hai, utni hi khoobsurat
+tumhari soch aur tumhari rooh bhi hai.
+</p>
+
+<br>
+
+<p>
+Happy Birthday once again Naaz.
+May Allah bless you with endless happiness,
+peace, health and love. ❤️
+</p>
+
+</div>
+
+<script>
+function openBook(){
+document.getElementById("book").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
